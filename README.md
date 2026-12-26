@@ -171,9 +171,9 @@ não só com a métrica estatística.
   o modelo capta); o choque mais claro e temporário foi o do RJ em
   fevereiro/março de 2018. Hipóteses sobre as causas desses padrões
   regionais **não foram verificadas** nos dados deste projeto.
-- Em agosto/2018 (até 19/08), o desempenho do modelo **equivale ao acaso**
-  (captura top 20% de 20,8%, contra 20% esperado ao acaso) — o desempenho
-  caiu ao nível do acaso; a causa não foi verificada.
+- Em agosto/2018 (até 19/08), o desempenho do modelo caiu ao nível do acaso
+  (captura top 20% de 20,8%, contra 20% esperado ao acaso) — causa não
+  verificada.
 
 ## Próximos passos
 
@@ -233,3 +233,5 @@ Dataset: **Olist Brazilian E-Commerce Public Dataset**, por Olist
 (https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licenciado sob
 **CC BY-NC-SA 4.0**. Uso deste projeto: portfólio, não comercial. Os dados
 brutos e processados não estão incluídos neste repositório.
+
+Código sob licença MIT. Os dados da Olist seguem a licença própria CC BY-NC-SA 4.0.
