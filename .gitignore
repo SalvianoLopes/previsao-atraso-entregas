@@ -5,3 +5,5 @@ __pycache__/
 *.zip
 *.csv
 .env
+reports/saida_*.txt
+reports/diagnostico_*.txt
